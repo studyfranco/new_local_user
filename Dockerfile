@@ -1,4 +1,4 @@
-FROM ghcr.io/studyfranco/docker-baseimages-debian:testing-video
+FROM ghcr.io/studyfranco/docker-baseimages-debian:testing
 
 LABEL maintainer="studyfranco@gmail.com"
 
@@ -23,7 +23,7 @@ RUN set -x \
 RUN set -x \
     && mkdir -p /var/cache/apt/archives/partial /var/lib/apt/lists/partial \
     && apt update \
-    && DEBIAN_FRONTEND=noninteractive apt-get install -y strace tmux --no-install-recommends --fix-missing \
+    && DEBIAN_FRONTEND=noninteractive apt-get install -y strace tmux ripgrep shellcheck --no-install-recommends --fix-missing \
     && apt autopurge -yy \
     && apt clean \
     && rm -rf /var/lib/apt/lists/* /var/log/* /var/tmp/* /tmp/*
