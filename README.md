@@ -44,4 +44,4 @@ docker exec -it codex_dev tmux attach -t the_new_user
 ```
 
 ## Last Update
-2026-11-15
+2026-12-15
