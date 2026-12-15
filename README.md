@@ -46,4 +46,4 @@ docker exec -it goose_video tmux attach -t the_new_user
 ```
 
 ## Last Update
-2026-11-15
+2026-12-15
